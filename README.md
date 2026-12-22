@@ -11,8 +11,8 @@ app_file: app.py
 
 # RetinaGuard AI
 
-Diabetic retinopathy screening API. The web interface is hosted separately and calls this service at `/api/predict`.
+Diabetic retinopathy screening from a colour fundus image.
 
-- API documentation: `/docs`
-- Service health: `/api/health`
-- Available models: `/api/models`
+Upload a fundus image, choose one of the three models, and select **Analyse image**. The result shows the diabetic retinopathy grade or an abstain decision, the confidence, the other-abnormality result, image-quality checks, and Grad-CAM views.
+
+RetinaGuard AI is a screening aid for research and demonstration. It is not a medical diagnosis.

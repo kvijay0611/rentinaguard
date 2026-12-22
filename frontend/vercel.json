@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://kvijay1911-retinaguard.hf.space/api/:path*"
-    }
-  ]
-}

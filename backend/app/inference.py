@@ -109,8 +109,7 @@ def preprocess(image_rgb: np.ndarray, size: int, device: torch.device) -> torch.
 def assess_quality(image_rgb: np.ndarray) -> dict:
     """Lightweight image checks reported alongside the prediction.
 
-    These checks do not change the model decision. They give the frontend a
-    signal when an upload is unusually dark, bright, or blurred.
+    These checks do not change the model decision. They report when an upload is unusually dark, bright, or blurred.
     """
     gray = cv2.cvtColor(image_rgb, cv2.COLOR_RGB2GRAY)
     brightness = float(gray.mean())
