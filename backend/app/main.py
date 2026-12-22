@@ -1,3 +1,4 @@
+import os
 from contextlib import asynccontextmanager
 
 import torch
@@ -7,7 +8,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.inference import InferenceError, RetinaGuardService
 from app.models import DEFAULT_MODEL, load_checkpoint
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+if os.getenv("RETINAGUARD_DEVICE", "").lower() == "cpu":
+    device = torch.device("cpu")
+else:
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 service = RetinaGuardService(device)
 
 

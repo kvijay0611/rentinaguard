@@ -1,10 +1,8 @@
-
 {
-    "rewrites": [
-      {
-        "source": "/api/:path*",
-        "destination": "https://YOUR-USERNAME-YOUR-SPACE.hf.space/api/:path*"
-      }
-    ]
-  }
-  
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://kvijay1911-retinaguard.hf.space/api/:path*"
+    }
+  ]
+}
